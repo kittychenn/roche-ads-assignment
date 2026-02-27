@@ -1,7 +1,7 @@
 ## Load Libraries ----------
 library(pharmaverseadam)
-library(gtsummary)
-library(gt)
+library(gtsummary) # not able to load
+library(gt) # not able to load
 
 ## Pull data ----------
 adsl <- pharmaverseadam::adsl
