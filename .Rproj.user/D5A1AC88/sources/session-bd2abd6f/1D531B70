@@ -1,0 +1,27 @@
+{
+    "id": "1D531B70",
+    "path": "~/Grad/roche-ads-assignment/question_2_adam/create_adsl.R",
+    "project_path": "question_2_adam/create_adsl.R",
+    "type": "r_source",
+    "hash": "0",
+    "contents": "",
+    "dirty": false,
+    "created": 1772163867370.0,
+    "source_on_save": false,
+    "relative_order": 4,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "145,16",
+        "scrollLine": "119"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1772165740,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1772165740162,
+    "read_only": false,
+    "read_only_alternatives": []
+}
