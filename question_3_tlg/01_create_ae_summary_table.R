@@ -1,7 +1,9 @@
-## Load Libraries ----------
+## Load libraries ----------
 library(pharmaverseadam)
-library(gtsummary) # not able to load
-library(gt) # not able to load
+library(gtsummary) 
+library(gt) 
+library(tidyverse)
+library(webshot2)
 
 ## Pull data ----------
 adsl <- pharmaverseadam::adsl
@@ -9,8 +11,11 @@ adae <- pharmaverseadam::adae
 
 ## Filter data ----------
 adae_final <- adae |>
-  # Filter treatment emergent AEs
-  filter(TRTEMFL == 'Y')
+  filter(
+    # Filter for safety population
+    SAFFL == "Y",
+    # Filter for treatment emergent AEs
+    TRTEMFL == 'Y')
 
 ## Create table for treatment-emergent adverse events (TEAEs) ----------
 tbl_teae <- tbl_hierarchical(
@@ -19,7 +24,8 @@ tbl_teae <- tbl_hierarchical(
   by = ACTARM,
   id = USUBJID,
   denominator = adsl,
-  overall_row = TRUE
+  overall_row = TRUE,
+  label = "..ard_hierarchical_overall.." ~ "Treatment Emergent AEs"
 ) |>
   sort_hierarchical(sort = everything() ~ "descending") 
 
