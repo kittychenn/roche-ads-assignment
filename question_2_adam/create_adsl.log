@@ -1,0 +1,13 @@
+=============================================
+Analysis started: 2026-02-28 21:34:04 
+R version: R version 4.5.2 (2025-10-31 ucrt) 
+=============================================
+
+Step 1: Convert ADSL from SDTM to ADaM 
+Step 2: Derive variables 
+Step 3: Data quality check 
+Test passed with 5 successes 🥇.
+=============================================
+Analysis ended: 2026-02-28 21:34:06 
+=============================================
+
