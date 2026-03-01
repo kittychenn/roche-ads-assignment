@@ -1,0 +1,13 @@
+=============================================
+Analysis started: 2026-02-28 19:56:32 
+R version: R version 4.5.2 (2025-10-31 ucrt) 
+=============================================
+
+Step 1: Derive DSCAT variable and create oak ID 
+Step 2: Map columns 
+Step 3: Data quality check 
+Test passed with 12 successes 🥇.
+=============================================
+Analysis ended: 2026-02-28 19:56:33 
+=============================================
+
