@@ -1,4 +1,4 @@
-# roche-ads-assignment
+# Roche Coding Assessment
 ## Overview
 Coding assignment for ADS programmer role at Roche
 
